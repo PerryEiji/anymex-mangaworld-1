@@ -1,5 +1,5 @@
 /**
- * MangaWorld - sorgente manga per AnymeX (runtime Mangayomi JS).
+ * MangaWorldAdult - sorgente manga per AnymeX (runtime Mangayomi JS).
  * Nome, dominio, icona e versione stanno in index.json: qui c'e' solo il parser.
  */
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
@@ -53,7 +53,7 @@ class DefaultExtension extends MProvider {
 
   get baseUrl() {
     const s = this.source;
-    return ((s && s.baseUrl) || "https://www.mangaworld.me").replace(/\/+$/, "");
+    return ((s && s.baseUrl) || "https://www.mangaworldadult.org/").replace(/\/+$/, "");
   }
 
   headers() {
